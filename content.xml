@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260429130437ZN7C32</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260429130437M0RFQK</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>COCINAMOS CON FRACCIONES</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>De la teoría a la mesa: explorando las fracciones en contextos reales</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Carmen Arjona González</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Esta Situación de Aprendizaje, dirigida a alumnado de 4º y 5º de Educación Primaria en un contexto multinivel, tiene como objetivo acercar el concepto de fracción a través de un enfoque práctico, significativo y contextualizado en la vida cotidiana: la cocina.
+
+A lo largo de la propuesta, el alumnado explorará el significado de las fracciones, su representación y su uso en situaciones reales mediante actividades manipulativas, dinámicas y cooperativas. Se fomentará la comprensión de las fracciones como parte de un todo, su equivalencia y su aplicación en la resolución de problemas cotidianos.
+
+Como producto final, el alumnado elaborará una receta de cocina en la que deberá adaptar y expresar las cantidades de los ingredientes utilizando fracciones. Esta receta será presentada mediante una herramienta digital (Canva o Genially), promoviendo así la competencia digital, y expuesta oralmente al resto del grupo, desarrollando la comunicación lingüística.
+
+La propuesta contribuye al desarrollo de múltiples competencias clave, como la competencia matemática, la competencia digital, la comunicación lingüística y el sentido de la iniciativa y autonomía personal, convirtiendo el aprendizaje en una experiencia motivadora, creativa y conectada con la realidad del alumnado.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777388000809</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>933c9585-6b79-4459-b4d3-9facd2e6f329</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>933c9585-6b79-4459-b4d3-9facd2e6f329</odePageId>
+      <odeBlockId>block-1777388224846-7ha7f1wvr</odeBlockId>
+      <blockName>Antes de comenzar, debemos saber que...</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>933c9585-6b79-4459-b4d3-9facd2e6f329</odePageId>
+          <odeBlockId>block-1777388224846-7ha7f1wvr</odeBlockId>
+          <odeIdeviceId>idevice-1777388224843-io4mjqwst</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El presente proyecto, titulado “Cocinamos con fracciones”, se enmarca en una propuesta didáctica cuyo centro de interés es la cocina como contexto real, cercano y significativo para el alumnado. A través del uso de recetas, se pretende trabajar el concepto de fracción y su aplicación práctica en situaciones cotidianas, favoreciendo así un aprendizaje funcional y conectado con la vida diaria.</p>
+<p>La propuesta está dirigida al alumnado de 4º y 5º de Educación Primaria en un contexto de aula multinivel de un centro rural. Esta característica implica la necesidad de diseñar actividades flexibles y adaptadas a diferentes ritmos y niveles de aprendizaje, promoviendo la inclusión y la participación activa de todo el alumnado.</p>
+<p>La temporalización aproximada del proyecto es de dos semanas, distribuidas en un total de diez sesiones. Durante este periodo se abordarán, en primer lugar, los conocimientos previos del alumnado, para posteriormente profundizar en el trabajo específico de las fracciones. A continuación, se desarrollará el proyecto en sí, culminando con la elaboración del producto final y su correspondiente exposición oral ante el grupo-clase.</p>
+<p>En cuanto a las áreas implicadas, aunque el eje principal corresponde a la asignatura de Matemáticas, el proyecto también integra contenidos y competencias de Lengua Castellana, especialmente en lo relativo a la expresión oral y escrita, así como de Educación Artística, a través del diseño y elaboración de la presentación digital. El idioma vehicular será la lengua castellana.</p>
+<p>El objetivo principal del proyecto es que el alumnado comprenda y aplique las fracciones en contextos reales mediante la elaboración de una receta de cocina. Para ello, el alumnado, organizado en grupos de trabajo cooperativo, deberá seleccionar una receta, expresar las cantidades de los ingredientes mediante fracciones, adaptar dichas cantidades (dobles, mitades, etc.), elaborar una presentación digital utilizando herramientas como Genially o Canva, y finalmente exponer su trabajo al resto de la clase.</p>
+<p>La propuesta metodológica se fundamenta en el uso de metodologías activas, tales como el aprendizaje cooperativo y el aprendizaje basado en proyectos (ABP), integrando además el uso de herramientas digitales como recurso para el aprendizaje. Se fomenta, asimismo, la autonomía del alumnado en el uso de la tecnología, promoviendo estrategias para la resolución de posibles dificultades técnicas.</p>
+<p>Este proyecto se justifica a partir de una reflexión previa derivada de la aplicación de una rutina de pensamiento, en la que se identificaron tanto fortalezas como aspectos de mejora en el uso de metodologías activas y herramientas digitales en el aula. Se constató que la utilización de contextos reales, como la cocina, incrementa la motivación del alumnado y facilita la comprensión de conceptos matemáticos abstractos, como las fracciones, por lo que se ha mantenido este enfoque práctico y significativo.</p>
+<p>No obstante, también se detectaron algunas dificultades, como la dependencia excesiva de la tecnología, la falta de autonomía del alumnado ante problemas técnicos y la diversidad de niveles en competencia digital. En respuesta a estas necesidades, el diseño del proyecto incorpora diversas medidas de mejora, entre las que se incluyen la planificación de actividades alternativas sin conexión, la enseñanza explícita de estrategias básicas de resolución de problemas técnicos (como el reinicio de dispositivos o la comprobación de la conexión), la asignación de roles dentro de los grupos —incluyendo la figura del responsable digital— y la adaptación de las tareas a los distintos niveles del alumnado.</p>
+<p>Asimismo, se ha previsto una integración progresiva y guiada de las herramientas digitales, con el fin de favorecer el desarrollo de la competencia digital de manera segura, responsable y autónoma. De este modo, el proyecto responde a una práctica docente más reflexiva, inclusiva y ajustada al contexto, contribuyendo tanto al aprendizaje matemático como al desarrollo integral del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777388224843-io4mjqwst","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El presente proyecto, titulado “Cocinamos con fracciones”, se enmarca en una propuesta didáctica cuyo centro de interés es la cocina como contexto real, cercano y significativo para el alumnado. A través del uso de recetas, se pretende trabajar el concepto de fracción y su aplicación práctica en situaciones cotidianas, favoreciendo así un aprendizaje funcional y conectado con la vida diaria.</p>\n<p>La propuesta está dirigida al alumnado de 4º y 5º de Educación Primaria en un contexto de aula multinivel de un centro rural. Esta característica implica la necesidad de diseñar actividades flexibles y adaptadas a diferentes ritmos y niveles de aprendizaje, promoviendo la inclusión y la participación activa de todo el alumnado.</p>\n<p>La temporalización aproximada del proyecto es de dos semanas, distribuidas en un total de diez sesiones. Durante este periodo se abordarán, en primer lugar, los conocimientos previos del alumnado, para posteriormente profundizar en el trabajo específico de las fracciones. A continuación, se desarrollará el proyecto en sí, culminando con la elaboración del producto final y su correspondiente exposición oral ante el grupo-clase.</p>\n<p>En cuanto a las áreas implicadas, aunque el eje principal corresponde a la asignatura de Matemáticas, el proyecto también integra contenidos y competencias de Lengua Castellana, especialmente en lo relativo a la expresión oral y escrita, así como de Educación Artística, a través del diseño y elaboración de la presentación digital. El idioma vehicular será la lengua castellana.</p>\n<p>El objetivo principal del proyecto es que el alumnado comprenda y aplique las fracciones en contextos reales mediante la elaboración de una receta de cocina. Para ello, el alumnado, organizado en grupos de trabajo cooperativo, deberá seleccionar una receta, expresar las cantidades de los ingredientes mediante fracciones, adaptar dichas cantidades (dobles, mitades, etc.), elaborar una presentación digital utilizando herramientas como Genially o Canva, y finalmente exponer su trabajo al resto de la clase.</p>\n<p>La propuesta metodológica se fundamenta en el uso de metodologías activas, tales como el aprendizaje cooperativo y el aprendizaje basado en proyectos (ABP), integrando además el uso de herramientas digitales como recurso para el aprendizaje. Se fomenta, asimismo, la autonomía del alumnado en el uso de la tecnología, promoviendo estrategias para la resolución de posibles dificultades técnicas.</p>\n<p>Este proyecto se justifica a partir de una reflexión previa derivada de la aplicación de una rutina de pensamiento, en la que se identificaron tanto fortalezas como aspectos de mejora en el uso de metodologías activas y herramientas digitales en el aula. Se constató que la utilización de contextos reales, como la cocina, incrementa la motivación del alumnado y facilita la comprensión de conceptos matemáticos abstractos, como las fracciones, por lo que se ha mantenido este enfoque práctico y significativo.</p>\n<p>No obstante, también se detectaron algunas dificultades, como la dependencia excesiva de la tecnología, la falta de autonomía del alumnado ante problemas técnicos y la diversidad de niveles en competencia digital. En respuesta a estas necesidades, el diseño del proyecto incorpora diversas medidas de mejora, entre las que se incluyen la planificación de actividades alternativas sin conexión, la enseñanza explícita de estrategias básicas de resolución de problemas técnicos (como el reinicio de dispositivos o la comprobación de la conexión), la asignación de roles dentro de los grupos —incluyendo la figura del responsable digital— y la adaptación de las tareas a los distintos niveles del alumnado.</p>\n<p>Asimismo, se ha previsto una integración progresiva y guiada de las herramientas digitales, con el fin de favorecer el desarrollo de la competencia digital de manera segura, responsable y autónoma. De este modo, el proyecto responde a una práctica docente más reflexiva, inclusiva y ajustada al contexto, contribuyendo tanto al aprendizaje matemático como al desarrollo integral del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777388708126-ueqm5yran</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROTECCIÓN DE DATOS PERSONALES Y DE DERECHOS DIGITALES</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROTECCIÓN DE DATOS PERSONALES Y DE DERECHOS DIGITALES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777388708126-ueqm5yran</odePageId>
+      <odeBlockId>block-1777388819709-kh4mlv0ip</odeBlockId>
+      <blockName>Seguridad digital: protege tu identidad online</blockName>
+      <iconName>alert</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777388708126-ueqm5yran</odePageId>
+          <odeBlockId>block-1777388819709-kh4mlv0ip</odeBlockId>
+          <odeIdeviceId>idevice-1777388819707-oeh3a2bo0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Seguridad digital.png" title="Seguridad digital: protege tu identidad online" width="363" height="915" alt="Infografía sobre seguridad digital dirigida al alumnado, que ofrece consejos básicos para proteger los datos personales, cuidar la identidad online, crear contraseñas seguras, navegar de forma responsable, respetar la privacidad y los derechos de autor, y saber cómo actuar ante posibles problemas en internet." /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777388819707-oeh3a2bo0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Seguridad digital.png\" title=\"Seguridad digital: protege tu identidad online\" width=\"363\" height=\"915\" alt=\"Infografía sobre seguridad digital dirigida al alumnado, que ofrece consejos básicos para proteger los datos personales, cuidar la identidad online, crear contraseñas seguras, navegar de forma responsable, respetar la privacidad y los derechos de autor, y saber cómo actuar ante posibles problemas en internet.\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777389197126-f19sv0ytf</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL: RECETA MATEMÁTICA</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL: RECETA MATEMÁTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777389197126-f19sv0ytf</odePageId>
+      <odeBlockId>block-1777389332891-l2dxbrb1c</odeBlockId>
+      <blockName>Elaboración y presentación digital de una receta utilizando fracciones en contextos reales.</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777389197126-f19sv0ytf</odePageId>
+          <odeBlockId>block-1777389332891-l2dxbrb1c</odeBlockId>
+          <odeIdeviceId>idevice-1777389332889-lplz935bj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este proyecto vais a convertiros en auténticos chefs matemáticos. Vuestro reto final será crear una receta digital en la que utilicéis las fracciones para expresar las cantidades de los ingredientes.</p>
+<p>Trabajaréis en pequeños grupos y tendréis que elegir una receta que os guste. Después, deberéis escribir los ingredientes utilizando fracciones (por ejemplo, 1/2 litro de leche o 3/4 de taza de azúcar) y también podréis modificar las cantidades (hacer el doble, la mitad, etc.).</p>
+<p>Para presentar vuestro trabajo, utilizaréis herramientas digitales como Canva o Genially. Con ellas podréis diseñar una receta visual, clara y atractiva, añadiendo imágenes, colores y organizando bien la información.</p>
+<p>Una vez terminada la receta, cada grupo realizará una exposición oral para explicarla al resto de la clase, apoyándose en su presentación digital.</p>
+<p>Con este proyecto no solo aprenderéis a usar mejor las fracciones, sino también a trabajar en equipo, a ser creativos, a organizar la información y a utilizar la tecnología de forma responsable. Además, aprenderéis a resolver pequeños problemas técnicos y a ayudaros entre vosotros cuando sea necesario.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777389332889-lplz935bj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este proyecto vais a convertiros en auténticos chefs matemáticos. Vuestro reto final será crear una receta digital en la que utilicéis las fracciones para expresar las cantidades de los ingredientes.</p>\n<p>Trabajaréis en pequeños grupos y tendréis que elegir una receta que os guste. Después, deberéis escribir los ingredientes utilizando fracciones (por ejemplo, 1/2 litro de leche o 3/4 de taza de azúcar) y también podréis modificar las cantidades (hacer el doble, la mitad, etc.).</p>\n<p>Para presentar vuestro trabajo, utilizaréis herramientas digitales como Canva o Genially. Con ellas podréis diseñar una receta visual, clara y atractiva, añadiendo imágenes, colores y organizando bien la información.</p>\n<p>Una vez terminada la receta, cada grupo realizará una exposición oral para explicarla al resto de la clase, apoyándose en su presentación digital.</p>\n<p>Con este proyecto no solo aprenderéis a usar mejor las fracciones, sino también a trabajar en equipo, a ser creativos, a organizar la información y a utilizar la tecnología de forma responsable. Además, aprenderéis a resolver pequeños problemas técnicos y a ayudaros entre vosotros cuando sea necesario.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777389422492-0p0tlwvk7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>HERRAMIENTAS DE CURACIÓN DE CONTENIDOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777389422492-0p0tlwvk7</odePageId>
+      <odeBlockId>block-1777389480795-2hjg0it45</odeBlockId>
+      <blockName>Nuestras herramientas serán...</blockName>
+      <iconName>case</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777389422492-0p0tlwvk7</odePageId>
+          <odeBlockId>block-1777389480795-2hjg0it45</odeBlockId>
+          <odeIdeviceId>idevice-1777389480790-qvjcyg7xh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Para ayudaros a realizar este proyecto, vamos a utilizar dos <strong>herramientas digitales</strong> que nos permitirán organizar y acceder fácilmente a distintos recursos que necesitaréis durante el trabajo.</p>
+<p>Por un lado, utilizaremos <strong>Padlet</strong>, donde encontraréis una recopilación de materiales como vídeos, explicaciones, ejemplos y otros recursos que os ayudarán a entender mejor las fracciones y a elaborar vuestra receta matemática. Podréis consultar este espacio siempre que lo necesitéis durante el proyecto:<br />👉 https://padlet.com/carjgon608/cocinando-con-fracciones-gv9fgtm5jvduwp7l</p>
+<p>Por otro lado, también utilizaremos <strong>Symbaloo</strong>, una herramienta que organiza recursos en forma de tablero visual con accesos directos. En este caso, encontraréis diferentes aplicaciones, herramientas y recursos digitales que utilizaremos en clase y que pueden ayudaros en vuestro aprendizaje diario:<br />👉 https://www.symbaloo.com/shared/AAAAA8-ae-8AA41_W3NscQ==</p>
+<p>Estas herramientas os permitirán aprender de forma más autónoma, acceder a la información de manera sencilla y tener todos los recursos importantes organizados en un mismo lugar.</p>
+<p> <br />Si quieres, puedo hacerlo aún más breve o con formato tipo instrucciones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777389480790-qvjcyg7xh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Para ayudaros a realizar este proyecto, vamos a utilizar dos <strong>herramientas digitales</strong> que nos permitirán organizar y acceder fácilmente a distintos recursos que necesitaréis durante el trabajo.</p>\n<p>Por un lado, utilizaremos <strong>Padlet</strong>, donde encontraréis una recopilación de materiales como vídeos, explicaciones, ejemplos y otros recursos que os ayudarán a entender mejor las fracciones y a elaborar vuestra receta matemática. Podréis consultar este espacio siempre que lo necesitéis durante el proyecto:<br />👉 https://padlet.com/carjgon608/cocinando-con-fracciones-gv9fgtm5jvduwp7l</p>\n<p>Por otro lado, también utilizaremos <strong>Symbaloo</strong>, una herramienta que organiza recursos en forma de tablero visual con accesos directos. En este caso, encontraréis diferentes aplicaciones, herramientas y recursos digitales que utilizaremos en clase y que pueden ayudaros en vuestro aprendizaje diario:<br />👉 https://www.symbaloo.com/shared/AAAAA8-ae-8AA41_W3NscQ==</p>\n<p>Estas herramientas os permitirán aprender de forma más autónoma, acceder a la información de manera sencilla y tener todos los recursos importantes organizados en un mismo lugar.</p>\n<p> <br />Si quieres, puedo hacerlo aún más breve o con formato tipo instrucciones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777389780770-dsieesjgi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>LÍNEA TEMPORAL DEL PROYECTO</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>LÍNEA TEMPORAL DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777389780770-dsieesjgi</odePageId>
+      <odeBlockId>block-1777389911923-marlwcpc1</odeBlockId>
+      <blockName>Secuenciación de actividades y tareas para el desarrollo de la situación de aprendizaje.</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777389780770-dsieesjgi</odePageId>
+          <odeBlockId>block-1777389911923-marlwcpc1</odeBlockId>
+          <odeIdeviceId>idevice-1777389911917-sbcrhohbp</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Línea temporal.png" title="Línea temporal" width="743" height="913" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/Línea temporal II.png" title="Línea temporal" width="842" height="742" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777389911917-sbcrhohbp","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Línea temporal.png\" title=\"Línea temporal\" width=\"743\" height=\"913\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/Línea temporal II.png\" title=\"Línea temporal\" width=\"842\" height=\"742\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777390364720-ud5mroy6g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRITERIOS DE EVALUACIÓN DE LAS ACTIVIDADES</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRITERIOS DE EVALUACIÓN DE LAS ACTIVIDADES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777390364720-ud5mroy6g</odePageId>
+      <odeBlockId>block-1777390510902-k6keelplr</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777390364720-ud5mroy6g</odePageId>
+          <odeBlockId>block-1777390510902-k6keelplr</odeBlockId>
+          <odeIdeviceId>idevice-1777390510901-8ceqgfiva</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Os dejo a continuación el enlace donde podéis consultar los criterios de evaluación que se aplicarán a las actividades de esta unidad. Es importante que lo reviséis con atención, ya que os ayudará a entender qué se espera de vuestro trabajo y cómo será valorado.</p>
+<p>👉 Criterios de evaluación:<br />https://docs.google.com/document/d/1_Vl29RlAp2ZuV38sp7H2BO4wTTC5SF1uJjQbNdC09so/edit?usp=sharing</p>
+<p>Si tenéis cualquier duda sobre alguno de los apartados o sobre cómo interpretar los criterios, podéis preguntarme en clase para aclararlo sin problema.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777390510901-8ceqgfiva","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Os dejo a continuación el enlace donde podéis consultar los criterios de evaluación que se aplicarán a las actividades de esta unidad. Es importante que lo reviséis con atención, ya que os ayudará a entender qué se espera de vuestro trabajo y cómo será valorado.</p>\n<p>👉 Criterios de evaluación:<br />https://docs.google.com/document/d/1_Vl29RlAp2ZuV38sp7H2BO4wTTC5SF1uJjQbNdC09so/edit?usp=sharing</p>\n<p>Si tenéis cualquier duda sobre alguno de los apartados o sobre cómo interpretar los criterios, podéis preguntarme en clase para aclararlo sin problema.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777390636599-x911x5x8u</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777390636599-x911x5x8u</odePageId>
+      <odeBlockId>block-1777390775830-qek6lrly0</odeBlockId>
+      <blockName>Evaluamos.</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777390636599-x911x5x8u</odePageId>
+          <odeBlockId>block-1777390775830-qek6lrly0</odeBlockId>
+          <odeIdeviceId>idevice-1777390775826-po4os3ile</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Os informo de que, junto con este mensaje, tenéis adjuntos los instrumentos de evaluación que se utilizarán en este proyecto: la rúbrica de evaluación y la diana de autoevaluación.</p>
+<p>Es importante que los reviséis con atención antes de comenzar, ya que os permitirán conocer con claridad qué aspectos se valorarán en vuestro trabajo y cómo podéis orientar vuestro proceso de mejora durante el desarrollo del proyecto. La diana, en particular, os ayudará a realizar una autoevaluación de vuestro progreso de forma sencilla y visual.</p>
+<p>Si tenéis dudas sobre cómo utilizarlos o interpretarlos, las resolveremos en clase.<img src="{{context_path}}/content/resources/RÚBRICA DE EVALUACIÓN.pdf" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/DIANAS DE EVALUACIÓN.pdf" alt="" /><img src="{{context_path}}/content/resources/RÚBRICA.png" width="837" height="587" alt="" /></p>
+<p><img src="{{context_path}}/content/resources/DIANA.png" width="636" height="906" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777390775826-po4os3ile","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Os informo de que, junto con este mensaje, tenéis adjuntos los instrumentos de evaluación que se utilizarán en este proyecto: la rúbrica de evaluación y la diana de autoevaluación.</p>\n<p>Es importante que los reviséis con atención antes de comenzar, ya que os permitirán conocer con claridad qué aspectos se valorarán en vuestro trabajo y cómo podéis orientar vuestro proceso de mejora durante el desarrollo del proyecto. La diana, en particular, os ayudará a realizar una autoevaluación de vuestro progreso de forma sencilla y visual.</p>\n<p>Si tenéis dudas sobre cómo utilizarlos o interpretarlos, las resolveremos en clase.<img src=\"{{context_path}}/content/resources/RÚBRICA DE EVALUACIÓN.pdf\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/DIANAS DE EVALUACIÓN.pdf\" alt=\"\" /><img src=\"{{context_path}}/content/resources/RÚBRICA.png\" width=\"837\" height=\"587\" alt=\"\" /></p>\n<p><img src=\"{{context_path}}/content/resources/DIANA.png\" width=\"636\" height=\"906\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777391507037-a75yd4v0t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777391507037-a75yd4v0t</odePageId>
+      <odeBlockId>block-1777391525314-5uublbrjh</odeBlockId>
+      <blockName>Guía didáctica.</blockName>
+      <iconName>passport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777391507037-a75yd4v0t</odePageId>
+          <odeBlockId>block-1777391525314-5uublbrjh</odeBlockId>
+          <odeIdeviceId>idevice-1777391525309-upggxawe6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La presente página, denominada «Guía didáctica», tiene como finalidad ofrecer una visión global del proyecto y facilitar su aplicación en el aula.</p>
+<p>En esta sección se incluye, al menos, el documento en el que se establece la relación entre las tareas del proyecto y los criterios de evaluación asociados, de manera que quede claramente identificado qué se evalúa en cada actividad.</p>
+<p>Además, esta guía puede ampliarse con otros elementos curriculares, como las competencias específicas trabajadas, los saberes básicos o cualquier otro componente relevante del currículo que ayude a contextualizar el proyecto.</p>
+<p>Por último, se podrán añadir observaciones y recomendaciones didácticas, con el objetivo de orientar a otros docentes en la puesta en práctica del proyecto, facilitando su comprensión, adaptación y desarrollo en el aula.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777391525309-upggxawe6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente página, denominada «Guía didáctica», tiene como finalidad ofrecer una visión global del proyecto y facilitar su aplicación en el aula.</p>\n<p>En esta sección se incluye, al menos, el documento en el que se establece la relación entre las tareas del proyecto y los criterios de evaluación asociados, de manera que quede claramente identificado qué se evalúa en cada actividad.</p>\n<p>Además, esta guía puede ampliarse con otros elementos curriculares, como las competencias específicas trabajadas, los saberes básicos o cualquier otro componente relevante del currículo que ayude a contextualizar el proyecto.</p>\n<p>Por último, se podrán añadir observaciones y recomendaciones didácticas, con el objetivo de orientar a otros docentes en la puesta en práctica del proyecto, facilitando su comprensión, adaptación y desarrollo en el aula.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1777391219986-1hs2cv9xx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1777391219986-1hs2cv9xx</odePageId>
+      <odeBlockId>block-1777391223205-06eijgcz8</odeBlockId>
+      <blockName>Créditos</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777391219986-1hs2cv9xx</odePageId>
+          <odeBlockId>block-1777391223205-06eijgcz8</odeBlockId>
+          <odeIdeviceId>idevice-1777391223203-aydpm3iu1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría:</strong><br />Este proyecto ha sido elaborado por la docente Carmen Arjona González.</p>
+<p><strong>Descripción:</strong><br />Este trabajo forma parte del proyecto de aula y tiene como finalidad la comprensión y aplicación del concepto de fracción en contextos reales y significativos, utilizando la cocina como eje motivador. A través de la elaboración de una receta matemática, se pretende que el alumnado sea capaz de representar, interpretar y modificar cantidades mediante fracciones, desarrollando así su competencia matemática de forma funcional.. En él se desarrollan los contenidos trabajados en clase y se aplican las competencias correspondientes a la unidad.</p>
+<p><strong>Licencia de uso:</strong><br />Este material se distribuye bajo una licencia de uso educativo, lo que significa que puede ser utilizado y compartido con fines académicos, siempre citando la autoría correspondiente y sin fines comerciales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777391223203-aydpm3iu1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría:</strong><br />Este proyecto ha sido elaborado por la docente Carmen Arjona González.</p>\n<p><strong>Descripción:</strong><br />Este trabajo forma parte del proyecto de aula y tiene como finalidad la comprensión y aplicación del concepto de fracción en contextos reales y significativos, utilizando la cocina como eje motivador. A través de la elaboración de una receta matemática, se pretende que el alumnado sea capaz de representar, interpretar y modificar cantidades mediante fracciones, desarrollando así su competencia matemática de forma funcional.. En él se desarrollan los contenidos trabajados en clase y se aplican las competencias correspondientes a la unidad.</p>\n<p><strong>Licencia de uso:</strong><br />Este material se distribuye bajo una licencia de uso educativo, lo que significa que puede ser utilizado y compartido con fines académicos, siempre citando la autoría correspondiente y sin fines comerciales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1777391219986-1hs2cv9xx</odePageId>
+      <odeBlockId>block-1777393724887-yslcv292q</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1777391219986-1hs2cv9xx</odePageId>
+          <odeBlockId>block-1777393724887-yslcv292q</odeBlockId>
+          <odeIdeviceId>idevice-1777393724882-b873x8ifr</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">COCINAMOS CON FRACCIONES</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Esta Situación de Aprendizaje, dirigida a alumnado de 4º y 5º de Educación Primaria en un contexto multinivel, tiene como objetivo acercar el concepto de fracción a través de un enfoque práctico, significativo y contextualizado en la vida cotidiana: la cocina.
+
+A lo largo de la propuesta, el alumnado explorará el significado de las fracciones, su representación y su uso en situaciones reales mediante actividades manipulativas, dinámicas y cooperativas. Se fomentará la comprensión de las fracciones como parte de un todo, su equivalencia y su aplicación en la resolución de problemas cotidianos.
+
+Como producto final, el alumnado elaborará una receta de cocina en la que deberá adaptar y expresar las cantidades de los ingredientes utilizando fracciones. Esta receta será presentada mediante una herramienta digital (Canva o Genially), promoviendo así la competencia digital, y expuesta oralmente al resto del grupo, desarrollando la comunicación lingüística.
+
+La propuesta contribuye al desarrollo de múltiples competencias clave, como la competencia matemática, la competencia digital, la comunicación lingüística y el sentido de la iniciativa y autonomía personal, convirtiendo el aprendizaje en una experiencia motivadora, creativa y conectada con la realidad del alumnado.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Carmen Arjona González</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
